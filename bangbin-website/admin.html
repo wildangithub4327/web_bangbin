@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Admin | BangBin</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+
+<body class="admin-page">
+
+    <aside class="admin-sidebar" id="adminSidebar">
+        <div class="sidebar-brand">
+            <div class="sidebar-logo">♻</div>
+            <span>Bang<span>Bin</span></span>
+        </div>
+
+        <p class="sidebar-caption">Panel Admin</p>
+
+        <nav class="sidebar-navigation">
+            <a href="#dashboard" class="sidebar-link active" data-section="dashboard">
+                <span class="sidebar-icon">⌂</span>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="#mitra" class="sidebar-link" data-section="mitra">
+                <span class="sidebar-icon">♧</span>
+                <span>Mitra</span>
+            </a>
+
+            <a href="#jadwal" class="sidebar-link" data-section="jadwal">
+                <span class="sidebar-icon">▦</span>
+                <span>Jadwal Pick Up</span>
+            </a>
+
+            <button class="sidebar-link sidebar-dropdown" id="contentToggle" type="button">
+                <span class="sidebar-icon">▣</span>
+                <span>Konten Website</span>
+                <span class="dropdown-arrow">⌄</span>
+            </button>
+
+            <div class="sidebar-submenu" id="contentSubmenu">
+                <a href="#halaman-utama" data-section="halaman-utama">Halaman Utama</a>
+                <a href="#artikel-edukasi" data-section="artikel-edukasi">Artikel Edukasi</a>
+                <a href="#program" data-section="program">Program</a>
+            </div>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="#pengaturan" class="sidebar-link" data-section="pengaturan">
+                <span class="sidebar-icon">⚙</span>
+                <span>Pengaturan</span>
+            </a>
+
+            <button class="sidebar-link logout-link" id="logoutButton" type="button">
+                <span class="sidebar-icon">⇥</span>
+                <span>Logout</span>
+            </button>
+        </div>
+    </aside>
+
+    <main class="admin-main" id="dashboard">
+        <header class="admin-topbar">
+            <button class="mobile-menu" id="mobileMenu" type="button">☰</button>
+
+            <div class="page-heading">
+                <h1>Dashboard Admin</h1>
+                <p>Kelola mitra, jadwal pick up, dan konten website BangBin.</p>
+            </div>
+
+            <div class="admin-profile">
+                <button class="notification-button" type="button" aria-label="Notifikasi">
+                    ♧
+                    <span></span>
+                </button>
+
+                <div class="profile-divider"></div>
+
+                <div class="admin-avatar">A</div>
+
+                <div class="profile-text">
+                    <strong>Admin BangBin</strong>
+                    <span>Pengelola Sistem</span>
+                </div>
+
+                <span class="profile-arrow">⌄</span>
+            </div>
+        </header>
+
+        <section class="overview-grid">
+            <article class="overview-card total-card">
+                <div class="total-icon">♟</div>
+                <div class="total-content">
+                    <h2>Total Mitra</h2>
+                    <strong id="totalPartners">0</strong>
+                    <span class="active-label">✓ Mitra Terdaftar</span>
+                </div>
+                <div class="card-decoration">✿</div>
+            </article>
+
+            <article class="overview-card schedule-card" id="jadwal">
+                <div class="schedule-heading">
+                    <span class="schedule-main-icon">▦</span>
+                    <h2>Jadwal Pick Up per Hari</h2>
+                </div>
+
+                <div class="schedule-days">
+                    <div class="schedule-day">
+                        <strong>Senin</strong>
+                        <span>🚚 <b>5 mitra</b></span>
+                    </div>
+                    <div class="schedule-day">
+                        <strong>Selasa</strong>
+                        <span>🚚 <b>4 mitra</b></span>
+                    </div>
+                    <div class="schedule-day">
+                        <strong>Rabu</strong>
+                        <span>🚚 <b>5 mitra</b></span>
+                    </div>
+                    <div class="schedule-day">
+                        <strong>Kamis</strong>
+                        <span>🚚 <b>6 mitra</b></span>
+                    </div>
+                    <div class="schedule-day">
+                        <strong>Jumat</strong>
+                        <span>🚚 <b>4 mitra</b></span>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <section class="partner-section" id="mitra">
+            <div class="section-heading">
+                <div class="section-title">
+                    <div class="section-icon">♟</div>
+                    <div>
+                        <h2>Daftar Mitra</h2>
+                        <p>Kelola data mitra, lihat jadwal, dan unggah nota pick up serta laporan bulanan.</p>
+                    </div>
+                </div>
+
+                <div class="search-box">
+                    <span>⌕</span>
+                    <input type="search" id="searchPartner" placeholder="Cari nama mitra...">
+                </div>
+            </div>
+
+            <div class="table-wrapper">
+                <table class="partner-table">
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Nama Mitra</th>
+                            <th>Jenis Mitra</th>
+                            <th>Alamat</th>
+                            <th>Jadwal Pick Up</th>
+                            <th>Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody id="partnerTableBody"></tbody>
+                </table>
+
+                <div class="empty-state" id="emptyState" hidden>
+                    <span>⌕</span>
+                    <strong>Mitra tidak ditemukan</strong>
+                    <p>Coba gunakan kata kunci pencarian lain.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="admin-placeholder" id="halaman-utama">
+            <h2>Halaman Utama</h2>
+            <p>Pengelolaan konten halaman utama website BangBin.</p>
+            <span>Fitur ini akan dikembangkan selanjutnya.</span>
+        </section>
+
+        <section class="admin-placeholder" id="artikel-edukasi">
+            <h2>Artikel Edukasi</h2>
+            <p>Pengelolaan artikel edukasi pengelolaan botol plastik.</p>
+            <span>Fitur ini akan dikembangkan selanjutnya.</span>
+        </section>
+
+        <section class="admin-placeholder" id="program">
+            <h2>Program</h2>
+            <p>Pengelolaan informasi program dan kemitraan BangBin.</p>
+            <span>Fitur ini akan dikembangkan selanjutnya.</span>
+        </section>
+
+        <section class="admin-placeholder" id="pengaturan">
+            <h2>Pengaturan</h2>
+            <p>Pengaturan akun dan sistem admin BangBin.</p>
+            <span>Fitur ini akan dikembangkan selanjutnya.</span>
+        </section>
+    </main>
+
+    <!-- MODAL DETAIL MITRA -->
+    <div class="modal-overlay" id="detailModal">
+        <div class="admin-modal">
+            <button class="modal-close" data-close-modal type="button">×</button>
+            <h2>Detail Mitra</h2>
+            <div id="detailContent"></div>
+        </div>
+    </div>
+
+    <!-- MODAL EDIT MITRA -->
+    <div class="modal-overlay" id="editModal">
+        <div class="admin-modal">
+            <button class="modal-close" data-close-modal type="button">×</button>
+            <h2>Edit Data Mitra</h2>
+
+            <form id="editPartnerForm">
+                <input type="hidden" id="editPartnerId">
+
+                <label for="editName">Nama Mitra</label>
+                <input type="text" id="editName" required>
+
+                <label for="editCategory">Jenis Mitra</label>
+                <input type="text" id="editCategory" required>
+
+                <label for="editAddress">Alamat</label>
+                <input type="text" id="editAddress" required>
+
+                <label for="editCity">Kota</label>
+                <input type="text" id="editCity">
+
+                <label for="editPIC">Nama Penanggung Jawab</label>
+                <input type="text" id="editPIC">
+
+                <label for="editWhatsApp">WhatsApp</label>
+                <input type="text" id="editWhatsApp">
+
+                <button class="primary-button modal-submit" type="submit">Simpan Perubahan</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- INPUT FILE UNTUK SIMULASI UPLOAD -->
+    <input type="file" id="documentUpload" accept=".pdf,.jpg,.jpeg,.png" hidden>
+
+    <script src="js/admin.js"></script>
+</body>
+
+</html>

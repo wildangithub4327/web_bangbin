@@ -1,0 +1,1111 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Peta Drop-Bin | BangBin</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- =====================================
+         NAVBAR
+    ====================================== -->
+
+    <header class="navbar">
+
+        <a class="brand" href="index.html#home" aria-label="BangBin Home">
+            <span class="brand-mark">B</span>
+            <span>BangBin</span>
+        </a>
+
+        <button
+            class="menu-toggle"
+            id="menuToggle"
+            type="button"
+            aria-label="Buka menu navigasi"
+            aria-controls="navLinks"
+            aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
+
+            <a href="index.html">Home</a>
+            <a href="tentang.html">Tentang Kami</a>
+            <a href="dropbin.html" class="active" aria-current="page">Peta Drop-Bin</a>
+            <a href="edukasi.html">Edukasi</a>
+            <a href="program.html">Program &amp; Kemitraan</a>
+            <a href="kontak.html">Kontak Kami</a>
+
+        </nav>
+
+        <div class="nav-actions">
+
+            <a href="login.html" class="btn btn-outline">
+                Login Mitra
+            </a>
+
+            <a href="daftar.html" class="btn btn-orange">
+                Daftar Mitra
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <main class="dropbin-page">
+
+        <!-- =====================================
+             HERO DROP-BIN
+        ====================================== -->
+
+        <section class="dropbin-hero">
+
+            <div class="dropbin-hero-content">
+
+                <div class="dropbin-breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span>›</span>
+                    <span>Peta Drop-Bin</span>
+                </div>
+
+                <p class="dropbin-hero-eyebrow">
+                    Lokasi Pengumpulan BangBin
+                </p>
+
+                <h1>
+                    Peta Drop-Bin BangBin
+                </h1>
+
+                <p class="dropbin-hero-description">
+                    Temukan lokasi Drop-Bin untuk menyetorkan sampah
+                    botol plastik yang sudah disiapkan dengan metode SESIRESE.
+                </p>
+
+                <div class="dropbin-hero-actions">
+
+                    <a href="#dropbin-explorer" class="btn btn-orange">
+                        Lihat Lokasi <span>→</span>
+                    </a>
+
+                    <a href="#cara-setor" class="btn dropbin-btn-light">
+                        Cara Menyetor
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="dropbin-hero-visual" aria-hidden="true">
+
+                <div class="dropbin-hero-decoration decoration-one"></div>
+                <div class="dropbin-hero-decoration decoration-two"></div>
+
+                <div class="dropbin-illustration">
+
+                    <div class="dropbin-illustration-top"></div>
+
+                    <div class="dropbin-illustration-body">
+
+                        <div class="dropbin-illustration-logo">
+                            <span>B</span>
+                            <strong>BangBin</strong>
+                        </div>
+
+                        <p>Drop-Bin</p>
+
+                        <div class="dropbin-illustration-slot"></div>
+
+                        <span class="dropbin-recycle-symbol">♻</span>
+
+                    </div>
+
+                    <div class="dropbin-illustration-side"></div>
+
+                </div>
+
+            </div>
+
+            <span class="dropbin-hero-leaf hero-leaf-left"></span>
+            <span class="dropbin-hero-leaf hero-leaf-right"></span>
+
+        </section>
+
+
+        <!-- =====================================
+             PENCARIAN DAN PETA LOKASI
+        ====================================== -->
+
+        <section class="dropbin-location-section" id="dropbin-explorer">
+
+            <div class="dropbin-section-heading">
+
+                <p class="dropbin-section-eyebrow">
+                    Temukan Lokasi
+                </p>
+
+                <h2>
+                    Temukan Drop-Bin di Sekitarmu
+                </h2>
+
+                <p>
+                    Lihat daftar lokasi dan informasi Drop-Bin BangBin.
+                </p>
+
+            </div>
+
+
+            <div class="dropbin-data-notice">
+                <span>i</span>
+                <p>
+                    Data lokasi dan jam operasional pada tampilan ini masih contoh
+                    dan perlu diganti dengan data resmi BangBin.
+                </p>
+            </div>
+
+
+            <div class="dropbin-explorer-layout">
+
+                <!-- PANEL DAFTAR LOKASI -->
+
+                <div class="dropbin-side-panel">
+
+                    <div class="dropbin-search-row">
+
+                        <div class="dropbin-search-box">
+
+                            <span class="search-icon">⌕</span>
+
+                            <input
+                                type="search"
+                                id="dropbinSearch"
+                                placeholder="Cari lokasi, mis. sekolah, kecamatan"
+                                aria-label="Cari lokasi Drop-Bin">
+
+                        </div>
+
+                        <button
+                            type="button"
+                            class="dropbin-clear-search"
+                            id="dropbinClear"
+                            aria-label="Hapus pencarian">
+                            ×
+                        </button>
+
+                    </div>
+
+
+                    <!-- FILTER KATEGORI -->
+
+                    <div class="dropbin-filter-list" aria-label="Filter kategori lokasi">
+
+                        <button
+                            type="button"
+                            class="dropbin-filter-btn active"
+                            data-filter="all"
+                            aria-pressed="true">
+                            Semua
+                        </button>
+
+                        <button
+                            type="button"
+                            class="dropbin-filter-btn"
+                            data-filter="school"
+                            aria-pressed="false">
+                            Sekolah
+                        </button>
+
+                        <button
+                            type="button"
+                            class="dropbin-filter-btn"
+                            data-filter="community"
+                            aria-pressed="false">
+                            Komunitas
+                        </button>
+
+                        <button
+                            type="button"
+                            class="dropbin-filter-btn"
+                            data-filter="public"
+                            aria-pressed="false">
+                            Publik
+                        </button>
+
+                    </div>
+
+
+                    <div class="dropbin-list-heading">
+
+                        <strong>Daftar Lokasi</strong>
+
+                        <span id="dropbinResultCount">
+                            3 lokasi contoh
+                        </span>
+
+                    </div>
+
+
+                    <!-- DAFTAR LOKASI -->
+
+                    <div class="dropbin-list" id="dropbinList">
+
+                        <!-- LOKASI 1 -->
+
+                        <button
+                            type="button"
+                            class="dropbin-location-card active"
+                            data-location-id="1"
+                            data-category="school"
+                            data-name="Titik Sekolah 01"
+                            data-area="Beji, Depok"
+                            data-hours="Senin–Jumat, 08.00–16.00"
+                            aria-pressed="true">
+
+                            <div class="dropbin-location-thumb">
+                                <div class="mini-dropbin">
+                                    <span>B</span>
+                                    <small>BangBin</small>
+                                </div>
+                            </div>
+
+                            <div class="dropbin-card-content">
+
+                                <span class="dropbin-card-category">
+                                    Sekolah · Contoh
+                                </span>
+
+                                <h3>Titik Sekolah 01</h3>
+
+                                <p>
+                                    <span>⌖</span>
+                                    Beji, Depok
+                                </p>
+
+                                <p>
+                                    <span>◷</span>
+                                    Sen–Jum, 08.00–16.00
+                                </p>
+
+                            </div>
+
+                            <span class="dropbin-card-arrow">›</span>
+
+                        </button>
+
+
+                        <!-- LOKASI 2 -->
+
+                        <button
+                            type="button"
+                            class="dropbin-location-card"
+                            data-location-id="2"
+                            data-category="community"
+                            data-name="Titik Komunitas 02"
+                            data-area="Pancoran Mas, Depok"
+                            data-hours="Senin–Jumat, 08.00–15.00"
+                            aria-pressed="false">
+
+                            <div class="dropbin-location-thumb thumb-second">
+                                <div class="mini-dropbin">
+                                    <span>B</span>
+                                    <small>BangBin</small>
+                                </div>
+                            </div>
+
+                            <div class="dropbin-card-content">
+
+                                <span class="dropbin-card-category">
+                                    Komunitas · Contoh
+                                </span>
+
+                                <h3>Titik Komunitas 02</h3>
+
+                                <p>
+                                    <span>⌖</span>
+                                    Pancoran Mas, Depok
+                                </p>
+
+                                <p>
+                                    <span>◷</span>
+                                    Sen–Jum, 08.00–15.00
+                                </p>
+
+                            </div>
+
+                            <span class="dropbin-card-arrow">›</span>
+
+                        </button>
+
+
+                        <!-- LOKASI 3 -->
+
+                        <button
+                            type="button"
+                            class="dropbin-location-card"
+                            data-location-id="3"
+                            data-category="public"
+                            data-name="Titik Publik 03"
+                            data-area="Cimanggis, Depok"
+                            data-hours="Setiap hari, 07.00–17.00"
+                            aria-pressed="false">
+
+                            <div class="dropbin-location-thumb thumb-third">
+                                <div class="mini-dropbin">
+                                    <span>B</span>
+                                    <small>BangBin</small>
+                                </div>
+                            </div>
+
+                            <div class="dropbin-card-content">
+
+                                <span class="dropbin-card-category">
+                                    Publik · Contoh
+                                </span>
+
+                                <h3>Titik Publik 03</h3>
+
+                                <p>
+                                    <span>⌖</span>
+                                    Cimanggis, Depok
+                                </p>
+
+                                <p>
+                                    <span>◷</span>
+                                    Setiap hari, 07.00–17.00
+                                </p>
+
+                            </div>
+
+                            <span class="dropbin-card-arrow">›</span>
+
+                        </button>
+
+
+                    </div>
+
+
+                    <div class="dropbin-empty-state" id="dropbinEmpty" hidden>
+                        <span>⌕</span>
+                        <strong>Lokasi tidak ditemukan</strong>
+                        <p>Coba kata kunci atau kategori lainnya.</p>
+                    </div>
+
+                    <p class="dropbin-search-status" id="dropbinStatus" aria-live="polite"></p>
+
+                </div>
+
+
+                <!-- PANEL PETA -->
+
+                <div class="dropbin-map-panel">
+
+                    <div class="dropbin-map-topbar">
+
+                        <div>
+                            <span class="map-status-dot"></span>
+                            <strong>Peta Sebaran Drop-Bin</strong>
+                        </div>
+
+                        <span class="map-area-label">
+                            Depok
+                        </span>
+
+                    </div>
+
+
+                    <div class="dropbin-map-canvas" id="dropbinMapCanvas">
+
+                        <div class="dropbin-map-world" id="dropbinMapWorld">
+
+                            <!-- GAMBAR PETA ILUSTRASI -->
+
+                            <svg
+                                class="dropbin-map-art"
+                                viewBox="0 0 800 620"
+                                preserveAspectRatio="xMidYMid slice"
+                                aria-hidden="true">
+
+                                <rect width="800" height="620" fill="#eaf0e8"/>
+
+                                <path
+                                    d="M0 90 L800 520"
+                                    stroke="#dce9d8"
+                                    stroke-width="105"
+                                    fill="none"/>
+
+                                <path
+                                    d="M-50 470 L760 35"
+                                    stroke="#d4e3d1"
+                                    stroke-width="85"
+                                    fill="none"/>
+
+                                <path
+                                    d="M140 -30 L560 650"
+                                    stroke="#d9e8d7"
+                                    stroke-width="90"
+                                    fill="none"/>
+
+                                <path
+                                    d="M0 90 L800 520"
+                                    stroke="#ffffff"
+                                    stroke-width="7"
+                                    fill="none"/>
+
+                                <path
+                                    d="M-50 470 L760 35"
+                                    stroke="#ffffff"
+                                    stroke-width="7"
+                                    fill="none"/>
+
+                                <path
+                                    d="M140 -30 L560 650"
+                                    stroke="#ffffff"
+                                    stroke-width="7"
+                                    fill="none"/>
+
+                                <path
+                                    d="M-20 245 L800 310"
+                                    stroke="#ffffff"
+                                    stroke-width="5"
+                                    fill="none"/>
+
+                                <path
+                                    d="M320 -20 L245 650"
+                                    stroke="#ffffff"
+                                    stroke-width="5"
+                                    fill="none"/>
+
+                                <path
+                                    d="M580 -20 L700 640"
+                                    stroke="#ffffff"
+                                    stroke-width="5"
+                                    fill="none"/>
+
+                                <path
+                                    d="M60 0 L220 120 L350 100 L460 180"
+                                    stroke="#efc978"
+                                    stroke-width="9"
+                                    fill="none"/>
+
+                                <path
+                                    d="M620 0 L550 170 L650 290 L800 250"
+                                    stroke="#efc978"
+                                    stroke-width="8"
+                                    fill="none"/>
+
+                                <path
+                                    d="M0 570 L180 480 L290 520 L430 430"
+                                    stroke="#efc978"
+                                    stroke-width="8"
+                                    fill="none"/>
+
+                                <g fill="#cce4c7">
+                                    <path d="M20 20 L140 20 L130 115 L35 135 Z"/>
+                                    <path d="M450 40 L570 40 L590 115 L470 130 Z"/>
+                                    <path d="M650 370 L790 350 L770 500 L670 480 Z"/>
+                                    <path d="M80 350 L190 320 L215 420 L100 450 Z"/>
+                                </g>
+
+                                <g fill="#c6ded0">
+                                    <path d="M270 160 L390 130 L420 210 L300 240 Z"/>
+                                    <path d="M490 300 L600 275 L635 350 L520 380 Z"/>
+                                    <path d="M230 450 L360 410 L390 490 L260 520 Z"/>
+                                </g>
+
+                                <g
+                                    fill="none"
+                                    stroke="#ffffff"
+                                    stroke-width="3"
+                                    opacity="0.9">
+
+                                    <path d="M0 180 L800 180"/>
+                                    <path d="M0 390 L800 390"/>
+                                    <path d="M200 0 L200 620"/>
+                                    <path d="M420 0 L420 620"/>
+                                    <path d="M650 0 L650 620"/>
+
+                                </g>
+
+                            </svg>
+
+
+                            <!-- LABEL AREA -->
+
+                            <span class="map-place-label label-beji">
+                                Beji
+                            </span>
+
+                            <span class="map-place-label label-pancoran">
+                                Pancoran Mas
+                            </span>
+
+                            <span class="map-place-label label-cimanggis">
+                                Cimanggis
+                            </span>
+
+                            <span class="map-place-label label-depok">
+                                Depok
+                            </span>
+
+
+                            <!-- PIN LOKASI -->
+
+                            <button
+                                type="button"
+                                class="dropbin-map-pin pin-one active"
+                                data-location-id="1"
+                                aria-label="Pilih Titik Sekolah 01">
+                                <span>♻</span>
+                            </button>
+
+                            <button
+                                type="button"
+                                class="dropbin-map-pin pin-two"
+                                data-location-id="2"
+                                aria-label="Pilih Titik Komunitas 02">
+                                <span>♻</span>
+                            </button>
+
+                            <button
+                                type="button"
+                                class="dropbin-map-pin pin-three"
+                                data-location-id="3"
+                                aria-label="Pilih Titik Publik 03">
+                                <span>♻</span>
+                            </button>
+
+                        </div>
+
+
+                        <!-- POPUP INFORMASI PIN -->
+
+                        <div class="dropbin-map-popup" id="dropbinMapPopup">
+
+                            <div class="popup-thumb">
+                                <div class="mini-dropbin">
+                                    <span>B</span>
+                                    <small>BangBin</small>
+                                </div>
+                            </div>
+
+                            <div class="popup-info">
+
+                                <span>Lokasi terpilih · Contoh</span>
+
+                                <h3 id="popupTitle">
+                                    Titik Sekolah 01
+                                </h3>
+
+                                <p>
+                                    <span>⌖</span>
+                                    <span id="popupArea">Beji, Depok</span>
+                                </p>
+
+                                <p>
+                                    <span>◷</span>
+                                    <span id="popupHours">
+                                        Senin–Jumat, 08.00–16.00
+                                    </span>
+                                </p>
+
+                            </div>
+
+                            <button
+                                type="button"
+                                class="popup-close"
+                                id="popupClose"
+                                aria-label="Tutup informasi lokasi">
+                                ×
+                            </button>
+
+                        </div>
+
+
+                        <!-- KONTROL PETA -->
+
+                        <div class="dropbin-map-controls">
+
+                            <button
+                                type="button"
+                                id="zoomIn"
+                                aria-label="Perbesar peta">
+                                +
+                            </button>
+
+                            <button
+                                type="button"
+                                id="zoomOut"
+                                aria-label="Perkecil peta">
+                                −
+                            </button>
+
+                        </div>
+
+
+                        <span class="dropbin-map-disclaimer">
+                            Peta ilustrasi · Bukan peta navigasi
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             CARA MENYETOR
+        ====================================== -->
+
+        <section class="dropbin-howto" id="cara-setor">
+
+            <div class="dropbin-howto-visual">
+
+                <div class="howto-bottle">
+                    <span>♻</span>
+                </div>
+
+                <div class="howto-mini-bin">
+                    <strong>B</strong>
+                    <span>BangBin</span>
+                    <small>DROP-BIN</small>
+                </div>
+
+                <div class="howto-leaf leaf-a"></div>
+                <div class="howto-leaf leaf-b"></div>
+
+            </div>
+
+
+            <div class="dropbin-howto-content">
+
+                <p class="dropbin-section-eyebrow">
+                    Sebelum Menyetor
+                </p>
+
+                <h2>
+                    Cara Menyetor di Drop-Bin
+                </h2>
+
+                <p class="dropbin-howto-description">
+                    Siapkan botol plastik dengan mengikuti langkah SESIRESE
+                    sebelum menyetorkannya ke Drop-Bin.
+                </p>
+
+
+                <div class="dropbin-steps-grid">
+
+                    <article class="dropbin-step">
+
+                        <span class="step-number">1</span>
+
+                        <div class="step-icon">♧</div>
+
+                        <h3>Sedot</h3>
+
+                        <p>
+                            Keluarkan sisa isi kemasan.
+                        </p>
+
+                    </article>
+
+
+                    <article class="dropbin-step">
+
+                        <span class="step-number">2</span>
+
+                        <div class="step-icon">♢</div>
+
+                        <h3>Siram</h3>
+
+                        <p>
+                            Bilas dengan air hingga bersih.
+                        </p>
+
+                    </article>
+
+
+                    <article class="dropbin-step">
+
+                        <span class="step-number">3</span>
+
+                        <div class="step-icon">⌘</div>
+
+                        <h3>Remas</h3>
+
+                        <p>
+                            Kempiskan agar lebih hemat tempat.
+                        </p>
+
+                    </article>
+
+
+                    <article class="dropbin-step">
+
+                        <span class="step-number">4</span>
+
+                        <div class="step-icon">♧</div>
+
+                        <h3>Setor</h3>
+
+                        <p>
+                            Masukkan ke Drop-Bin terdekat.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             CTA
+        ====================================== -->
+
+        <section class="dropbin-cta">
+
+            <div class="dropbin-cta-content">
+
+                <p class="dropbin-cta-eyebrow">
+                    Mulai dari Langkah Sederhana
+                </p>
+
+                <h2>
+                    Yuk, Setor Plastikmu Sekarang!
+                </h2>
+
+                <p>
+                    Manfaatkan Drop-Bin BangBin dan jadilah bagian
+                    dari solusi pengelolaan sampah botol plastik.
+                </p>
+
+            </div>
+
+            <a href="#dropbin-explorer" class="btn btn-orange">
+                Lihat Daftar Lokasi <span>→</span>
+            </a>
+
+            <span class="dropbin-cta-decoration">✳</span>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer class="footer">
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+
+                <a href="index.html#home" class="brand footer-logo">
+                    <span class="brand-mark">B</span>
+                    BangBin
+                </a>
+
+                <p>
+                    Organisasi pengelolaan sampah botol plastik
+                    yang mengedukasi, mengumpulkan, dan berkolaborasi
+                    untuk lingkungan yang lebih baik.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Navigasi</h4>
+
+                <a href="index.html">Home</a>
+                <a href="tentang.html">Tentang Kami</a>
+                <a href="dropbin.html">Peta Drop-Bin</a>
+                <a href="edukasi.html">Edukasi</a>
+                <a href="program.html">Program &amp; Kemitraan</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Informasi</h4>
+
+                <a href="kontak.html">Kontak Kami</a>
+                <a href="daftar.html">Daftar Mitra</a>
+                <a href="login.html">Login Mitra</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>© 2026 BangBin. All rights reserved.</p>
+
+            <p>Membangun kebiasaan baik untuk lingkungan.</p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="js/main.js"></script>
+
+
+    <!-- SCRIPT PENCARIAN, FILTER, DAN PETA -->
+
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const searchInput = document.getElementById("dropbinSearch");
+            const clearButton = document.getElementById("dropbinClear");
+
+            const filterButtons = document.querySelectorAll(".dropbin-filter-btn");
+
+            const locationCards = document.querySelectorAll(".dropbin-location-card");
+            const mapPins = document.querySelectorAll(".dropbin-map-pin");
+
+            const emptyState = document.getElementById("dropbinEmpty");
+            const resultCount = document.getElementById("dropbinResultCount");
+            const statusText = document.getElementById("dropbinStatus");
+
+            const popup = document.getElementById("dropbinMapPopup");
+            const popupClose = document.getElementById("popupClose");
+
+            const popupTitle = document.getElementById("popupTitle");
+            const popupArea = document.getElementById("popupArea");
+            const popupHours = document.getElementById("popupHours");
+
+            const mapWorld = document.getElementById("dropbinMapWorld");
+
+            const zoomIn = document.getElementById("zoomIn");
+            const zoomOut = document.getElementById("zoomOut");
+
+            let activeFilter = "all";
+            let zoomLevel = 1;
+
+            function updateLocations() {
+
+                const keyword = searchInput.value.trim().toLowerCase();
+
+                let visibleCount = 0;
+
+                locationCards.forEach(function (card) {
+
+                    const category = card.dataset.category;
+                    const content = card.textContent.toLowerCase();
+
+                    const matchesCategory =
+                        activeFilter === "all" || category === activeFilter;
+
+                    const matchesSearch =
+                        content.includes(keyword);
+
+                    const isVisible = matchesCategory && matchesSearch;
+
+                    card.hidden = !isVisible;
+
+                    if (isVisible) {
+                        visibleCount++;
+                    }
+
+                });
+
+
+                mapPins.forEach(function (pin) {
+
+                    const relatedCard = Array.from(locationCards).find(function (card) {
+                        return card.dataset.locationId === pin.dataset.locationId;
+                    });
+
+                    pin.hidden = !relatedCard || relatedCard.hidden;
+
+                });
+
+
+                resultCount.textContent = visibleCount + " lokasi contoh";
+
+                emptyState.hidden = visibleCount !== 0;
+
+                statusText.textContent =
+                    visibleCount + " lokasi ditampilkan.";
+
+            }
+
+
+            function selectLocation(locationId) {
+
+                const selectedCard = Array.from(locationCards).find(function (card) {
+                    return card.dataset.locationId === locationId;
+                });
+
+                if (!selectedCard || selectedCard.hidden) {
+                    return;
+                }
+
+
+                locationCards.forEach(function (card) {
+
+                    const isSelected =
+                        card.dataset.locationId === locationId;
+
+                    card.classList.toggle("active", isSelected);
+                    card.setAttribute("aria-pressed", isSelected ? "true" : "false");
+
+                });
+
+
+                mapPins.forEach(function (pin) {
+
+                    const isSelected =
+                        pin.dataset.locationId === locationId;
+
+                    pin.classList.toggle("active", isSelected);
+
+                });
+
+
+                popupTitle.textContent = selectedCard.dataset.name;
+                popupArea.textContent = selectedCard.dataset.area;
+                popupHours.textContent = selectedCard.dataset.hours;
+
+                popup.hidden = false;
+
+            }
+
+
+            /* PENCARIAN */
+
+            searchInput.addEventListener("input", updateLocations);
+
+
+            clearButton.addEventListener("click", function () {
+
+                searchInput.value = "";
+
+                activeFilter = "all";
+
+                filterButtons.forEach(function (button) {
+
+                    const isActive = button.dataset.filter === "all";
+
+                    button.classList.toggle("active", isActive);
+                    button.setAttribute("aria-pressed", isActive ? "true" : "false");
+
+                });
+
+                updateLocations();
+                searchInput.focus();
+
+            });
+
+
+            /* FILTER KATEGORI */
+
+            filterButtons.forEach(function (button) {
+
+                button.addEventListener("click", function () {
+
+                    activeFilter = button.dataset.filter;
+
+                    filterButtons.forEach(function (item) {
+
+                        const isActive = item === button;
+
+                        item.classList.toggle("active", isActive);
+                        item.setAttribute("aria-pressed", isActive ? "true" : "false");
+
+                    });
+
+                    updateLocations();
+
+                });
+
+            });
+
+
+            /* KARTU LOKASI */
+
+            locationCards.forEach(function (card) {
+
+                card.addEventListener("click", function () {
+                    selectLocation(card.dataset.locationId);
+                });
+
+            });
+
+
+            /* PIN PETA */
+
+            mapPins.forEach(function (pin) {
+
+                pin.addEventListener("click", function () {
+                    selectLocation(pin.dataset.locationId);
+                });
+
+            });
+
+
+            /* TUTUP POPUP */
+
+            popupClose.addEventListener("click", function () {
+                popup.hidden = true;
+            });
+
+
+            /* ZOOM PETA */
+
+            function updateZoom() {
+                mapWorld.style.transform = "scale(" + zoomLevel + ")";
+            }
+
+            zoomIn.addEventListener("click", function () {
+
+                zoomLevel = Math.min(1.5, zoomLevel + 0.1);
+                updateZoom();
+
+            });
+
+            zoomOut.addEventListener("click", function () {
+
+                zoomLevel = Math.max(0.8, zoomLevel - 0.1);
+                updateZoom();
+
+            });
+
+
+            /* TAMPILAN AWAL */
+
+            updateLocations();
+            selectLocation("1");
+
+        });
+
+    </script>
+
+</body>
+
+</html>

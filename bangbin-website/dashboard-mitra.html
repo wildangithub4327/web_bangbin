@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Mitra | BangBin</title>
+  <link rel="stylesheet" href="css/dashboard-mitra.css">
+</head>
+<body class="partner-dashboard">
+
+  <aside class="dashboard-sidebar" id="dashboardSidebar">
+    <a href="index.html" class="dashboard-logo">
+      <span class="logo-mark">B</span>
+      <span>BangBin</span>
+    </a>
+
+    <p class="sidebar-label">MENU UTAMA</p>
+
+    <nav class="sidebar-nav">
+      <a href="#dashboard" class="sidebar-link active">▦ Dashboard</a>
+      <a href="#jadwal" class="sidebar-link">◷ Jadwal Pick Up</a>
+      <a href="#dokumen" class="sidebar-link">▤ Dokumen Mitra</a>
+      <a href="#profil" class="sidebar-link">♙ Profil Mitra</a>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <div class="sidebar-help">
+        <strong>Butuh bantuan?</strong>
+        <p>Hubungi tim BangBin jika membutuhkan bantuan.</p>
+        <a href="kontak.html">Hubungi Kami →</a>
+      </div>
+
+      <button type="button" id="logoutButton" class="logout-button">
+        ↪ Keluar
+      </button>
+    </div>
+  </aside>
+
+  <main class="dashboard-main">
+    <header class="dashboard-topbar">
+      <button type="button" class="mobile-menu" id="mobileMenu">☰</button>
+
+      <div class="topbar-title">
+        <small>PORTAL MITRA</small>
+        <strong>Dashboard Kemitraan</strong>
+      </div>
+
+      <div class="topbar-user">
+        <div class="user-avatar" id="topbarAvatar">M</div>
+        <div>
+          <strong id="topbarName">Nama Mitra</strong>
+          <small>Mitra BangBin</small>
+        </div>
+      </div>
+    </header>
+
+    <div class="dashboard-content">
+
+      <section class="welcome-section" id="dashboard">
+        <div>
+          <small class="eyebrow">DASHBOARD MITRA</small>
+          <h1>Halo, <span id="welcomeName">Mitra</span>!</h1>
+          <p>Selamat datang di portal kemitraan BangBin.</p>
+        </div>
+        <div class="welcome-date" id="currentDate"></div>
+      </section>
+
+      <section class="welcome-banner">
+        <div>
+          <small>INFORMASI KEMITRAAN</small>
+          <h2>Terima kasih telah menjadi bagian dari BangBin.</h2>
+          <p>Mari bersama membangun kebiasaan pengelolaan botol plastik yang lebih bertanggung jawab.</p>
+        </div>
+        <span class="banner-decoration">♻</span>
+      </section>
+
+      <section class="stats-grid">
+        <article class="stat-card">
+          <span class="stat-icon green">♙</span>
+          <div>
+            <small>Nama Instansi</small>
+            <strong id="statOrganization">-</strong>
+          </div>
+        </article>
+
+        <article class="stat-card">
+          <span class="stat-icon orange">▤</span>
+          <div>
+            <small>Kategori Mitra</small>
+            <strong id="statCategory">-</strong>
+          </div>
+        </article>
+
+        <article class="stat-card">
+          <span class="stat-icon pale">◷</span>
+          <div>
+            <small>Jumlah Anggota</small>
+            <strong id="statMembers">-</strong>
+          </div>
+        </article>
+      </section>
+
+      <section class="content-grid">
+        <article class="dashboard-card" id="jadwal">
+          <div class="card-heading">
+            <div>
+              <small class="eyebrow">PICK UP</small>
+              <h2>Jadwal Pick Up</h2>
+            </div>
+            <span class="card-icon">◷</span>
+          </div>
+          <p class="card-description">
+            Informasi jadwal penjemputan botol plastik untuk mitra Anda.
+          </p>
+          <div class="empty-state">
+            <span>▣</span>
+            <strong>Belum ada jadwal</strong>
+            <p>Informasi jadwal pick up akan ditampilkan di sini.</p>
+          </div>
+        </article>
+
+        <article class="dashboard-card" id="dokumen">
+          <div class="card-heading">
+            <div>
+              <small class="eyebrow">DOKUMEN</small>
+              <h2>Dokumen Mitra</h2>
+            </div>
+            <span class="card-icon">▤</span>
+          </div>
+          <p class="card-description">
+            Informasi dokumen yang berkaitan dengan kemitraan Anda.
+          </p>
+          <div class="empty-state">
+            <span>▧</span>
+            <strong>Belum ada dokumen</strong>
+            <p>Dokumen mitra akan ditampilkan di sini.</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="dashboard-card profile-card" id="profil">
+        <div class="card-heading">
+          <div>
+            <small class="eyebrow">INFORMASI AKUN</small>
+            <h2>Profil Mitra</h2>
+          </div>
+          <span class="card-icon">♙</span>
+        </div>
+
+        <div class="profile-content">
+          <div class="profile-avatar" id="profileAvatar">M</div>
+
+          <div class="profile-details">
+            <h3 id="profileOrganization">Nama Instansi</h3>
+            <span class="profile-tag" id="profileCategory">Kategori Mitra</span>
+
+            <div class="profile-information">
+              <div>
+                <small>Nama PIC</small>
+                <strong id="profilePIC">-</strong>
+              </div>
+              <div>
+                <small>Email</small>
+                <strong id="profileEmail">-</strong>
+              </div>
+              <div>
+                <small>WhatsApp</small>
+                <strong id="profileWhatsApp">-</strong>
+              </div>
+              <div>
+                <small>Jumlah Anggota</small>
+                <strong id="profileMembers">-</strong>
+              </div>
+              <div class="profile-address">
+                <small>Alamat</small>
+                <strong id="profileAddress">-</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="dashboard-footer">
+        <p>© 2026 BangBin · Plastic Recycle Solutions</p>
+        <a href="index.html">Kembali ke Website Utama →</a>
+      </footer>
+
+    </div>
+  </main>
+
+  <script src="js/dashboard-mitra.js"></script>
+</body>
+</html>
