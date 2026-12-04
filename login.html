@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Mitra | BangBin</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/login.css">
+</head>
+
+<body class="login-page">
+
+    <!-- NAVBAR GLOBAL BANGBIN -->
+
+    <!-- NAVBAR GLOBAL BANGBIN -->
+    <header class="navbar">
+
+        <a href="index.html" class="brand">
+            <span class="brand-mark">B</span>
+            <span>BangBin</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka menu navigasi"
+            aria-controls="navLinks" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
+            <a href="index.html">Home</a>
+            <a href="tentang.html">Tentang Kami</a>
+            <a href="dropbin.html">Peta Drop-Bin</a>
+            <a href="edukasi.html">Edukasi</a>
+            <a href="program.html">Program &amp; Kemitraan</a>
+            <a href="kontak.html">Kontak Kami</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="login.html" class="btn btn-outline">Login Mitra</a>
+            <a href="daftar.html" class="btn btn-orange">Daftar Mitra</a>
+        </div>
+
+    </header>
+
+    <!-- LOGIN CONTENT -->
+    <main class="login-layout">
+
+        <!-- LEFT CONTENT -->
+        <section class="login-intro">
+
+            <p class="login-eyebrow">
+                <span></span>
+                PORTAL MITRA BANGBIN
+            </p>
+
+            <h1>
+                Masuk ke<br>
+                Akun <span>BangBin</span>
+            </h1>
+
+            <p class="login-description">
+                Kelola kolaborasi, pantau kontribusi, dan akses layanan
+                kemitraan pengelolaan botol plastik bersama BangBin.
+            </p>
+
+            <div class="login-features">
+
+                <div class="feature-item">
+                    <span class="feature-icon">▥</span>
+                    <div>
+                        <h3>Pantau Kontribusi</h3>
+                        <p>Lihat ringkasan pengumpulan botol plastik.</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <span class="feature-icon">▤</span>
+                    <div>
+                        <h3>Akses Laporan</h3>
+                        <p>Dapatkan informasi rekap kegiatan kemitraan.</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <span class="feature-icon">♧</span>
+                    <div>
+                        <h3>Kolaborasi Program</h3>
+                        <p>Ikuti program dan edukasi lingkungan.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- ILLUSTRATION -->
+            <div class="login-illustration" aria-hidden="true">
+                <div class="illustration-circle"></div>
+                <div class="illustration-recycle">♻</div>
+
+                <div class="illustration-bottle">
+                    <div class="bottle-cap"></div>
+                    <div class="bottle-neck"></div>
+                    <div class="bottle-body"></div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- RIGHT LOGIN CARD -->
+        <section class="login-card">
+
+            <div class="card-brand">
+                <span class="card-brand-icon">♻</span>
+                <span>Bang<span>Bin</span></span>
+            </div>
+
+            <div class="card-heading">
+                <h2>Login ke Akun Anda</h2>
+                <p>
+                    Gunakan email terdaftar sebagai mitra
+                    atau akun admin untuk masuk.
+                </p>
+            </div>
+
+            <form id="loginForm">
+
+                <div class="login-field">
+                    <label for="loginEmail">Email</label>
+
+                    <input type="email" id="loginEmail" name="email" placeholder="Masukkan email Anda"
+                        autocomplete="username" required>
+                </div>
+
+                <div class="login-field">
+                    <label for="loginPassword">Password</label>
+
+                    <div class="password-wrapper">
+                        <input type="password" id="loginPassword" name="password" placeholder="Masukkan password"
+                            autocomplete="current-password" required>
+
+                        <button type="button" id="togglePassword" aria-label="Tampilkan password" aria-pressed="false">
+                            Lihat
+                        </button>
+                    </div>
+                </div>
+
+                <div class="login-options">
+
+                    <label class="remember-label">
+                        <input type="checkbox" id="rememberMe">
+                        <span>Ingat saya</span>
+                    </label>
+
+                    <a href="#" id="forgotPassword">
+                        Lupa password?
+                    </a>
+
+                </div>
+
+                <button type="submit" class="login-submit">
+                    Masuk
+                </button>
+
+                <p id="loginStatus" class="login-status" role="status" aria-live="polite" hidden></p>
+
+            </form>
+
+            <div class="login-divider">
+                <span>atau</span>
+            </div>
+
+            <!-- ADMIN INFORMATION -->
+            <div class="admin-info">
+
+                <div class="admin-icon">♙</div>
+
+                <div>
+                    <h3>Akun Admin (Pengelola)</h3>
+                    <p>
+                        Untuk simulasi prototype, gunakan email
+                        <strong>admin@gmail.com</strong>
+                        untuk jalur Admin.
+                    </p>
+                </div>
+
+            </div>
+
+            <p class="login-register">
+                Belum menjadi mitra?
+                <a href="daftar.html">Daftar sekarang →</a>
+            </p>
+
+        </section>
+
+    </main>
+
+    <script src="js/login.js"></script>
+
+</body>
+
+</html>
